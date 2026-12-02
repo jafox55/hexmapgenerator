@@ -1,13 +1,13 @@
 {
   "terrains": {
-    "Plains": {"hours": 3, "color": "#D9E4A0", "neighbors": ["Forest", "Hills", "Desert", "Swamp", "Tundra"], "endWeight": 1, "icon": "icons/plains.png"},
-    "Desert": {"hours": 4, "color": "#F0D48A", "neighbors": ["Plains", "Hills"], "endWeight": 1, "icon": "icons/desert.png"},
-    "Tundra": {"hours": 4, "color": "#DCE7EF", "neighbors": ["Plains", "Forest", "Mountains"], "endWeight": 1, "icon": "icons/tundra.png"},
-    "Hills": {"hours": 5, "color": "#B8925C", "neighbors": ["Plains", "Mountains", "Forested Hills", "Desert"], "endWeight": 1, "icon": "icons/hills.png", "iconRaise": 0.5},
-    "Forest": {"hours": 5, "color": "#2F6B35", "neighbors": ["Plains", "Forested Hills", "Swamp", "Tundra"], "endWeight": 1, "icon": "icons/forest.png"},
-    "Forested Hills": {"hours": 6, "color": "#7E9B48", "neighbors": ["Forest", "Hills", "Mountains"], "endWeight": 0.85, "icon": "icons/forested-hills.png", "iconRaise": 0.7},
-    "Swamp": {"hours": 7, "color": "#4E6E66", "neighbors": ["Plains", "Forest"], "endWeight": 0.7, "icon": "icons/swamp.png"},
-    "Mountains": {"hours": 9, "color": "#8C8783", "neighbors": ["Hills", "Forested Hills", "Tundra"], "endWeight": 0.4, "icon": "icons/mountains.png", "iconRaise": 0.8}
+    "Plains": {"hours": 5, "color": "#D9E4A0", "neighbors": ["Forest", "Hills", "Desert", "Swamp", "Tundra"], "endWeight": 1, "icon": "icons/plains.png"},
+    "Desert": {"hours": 6, "color": "#F0D48A", "neighbors": ["Plains", "Hills"], "endWeight": 1, "icon": "icons/desert.png"},
+    "Tundra": {"hours": 6, "color": "#DCE7EF", "neighbors": ["Plains", "Forest", "Mountains"], "endWeight": 1, "icon": "icons/tundra.png"},
+    "Hills": {"hours": 7, "color": "#B8925C", "neighbors": ["Plains", "Mountains", "Forested Hills", "Desert"], "endWeight": 1, "icon": "icons/hills.png", "iconRaise": 0.5},
+    "Forest": {"hours": 7, "color": "#2F6B35", "neighbors": ["Plains", "Forested Hills", "Swamp", "Tundra"], "endWeight": 1, "icon": "icons/forest.png"},
+    "Forested Hills": {"hours": 8, "color": "#7E9B48", "neighbors": ["Forest", "Hills", "Mountains"], "endWeight": 0.85, "icon": "icons/forested-hills.png", "iconRaise": 0.7},
+    "Swamp": {"hours": 9, "color": "#4E6E66", "neighbors": ["Plains", "Forest"], "endWeight": 0.7, "icon": "icons/swamp.png"},
+    "Mountains": {"hours": 11, "color": "#8C8783", "neighbors": ["Hills", "Forested Hills", "Tundra"], "endWeight": 0.4, "icon": "icons/mountains.png", "iconRaise": 0.8}
   },
   "tiles": [
     {"id": 1, "sideA": "Plains", "sideB": "Forested Hills"},
